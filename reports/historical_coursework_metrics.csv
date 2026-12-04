@@ -1,0 +1,11 @@
+analysis,model,metric,value
+synthetic tree regression,single tree,test_mse,9698.788657621953
+synthetic tree regression,bagging,test_mse,5898.868863427924
+synthetic tree regression,random forest,test_mse,4866.640683929776
+synthetic polynomial regression,degree 2,test_mse,231.93
+synthetic polynomial regression,degree 3,test_mse,122.18
+synthetic polynomial regression,degree 4,test_mse,128.57
+synthetic polynomial regression,degree 10,test_mse,157.83
+employment time series,original,adf_p,0.9776748225226093
+employment time series,seasonal difference,adf_p,0.003973023269176169
+employment time series,first difference,adf_p,0.00004337640139941234
