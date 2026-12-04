@@ -28,7 +28,24 @@ python src/inference.py --reps 200 --out results
 python src/tree_split.py
 ```
 
-The workflow runs eight tests and both demonstrations. Outputs are interval_coverage.csv and permutation_rejection.csv. Numerical simulation results remain unverified until execution is checked.
+The workflow runs eight tests and both demonstrations. Outputs are interval_coverage.csv and permutation_rejection.csv. All eight tests and both demonstrations passed in [run 47259795445](https://github.com/VenusQueen/Statistical-Modeling/actions/runs/47259795445).
+
+## Verified simulation results
+
+| Distribution | n | Normal interval coverage | Bootstrap coverage |
+|---|---:|---:|---:|
+| Normal | 15 | 0.955 | 0.950 |
+| Normal | 60 | 0.950 | 0.940 |
+| Exponential | 15 | 0.890 | 0.895 |
+| Exponential | 60 | 0.955 | 0.945 |
+
+| Mean shift | Permutation rejection rate |
+|---|---:|
+| 0 | 0.030 |
+| 0.5 | 0.310 |
+| 1.0 | 0.825 |
+
+The small skewed-sample condition undercovered the nominal 95% target in this simulation. The rejection rate rose with effect size. Monte Carlo uncertainty limits fine comparisons. The regression split returned threshold 0, means 0 and 5, SSE 0 and gain 37.5, matching the analytical fixture. Values are transcribed from the 200-replicate execution, not the three-replicate smoke test.
 
 ## Limitations
 
