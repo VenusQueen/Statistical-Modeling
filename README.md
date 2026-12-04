@@ -2,7 +2,7 @@
 
 **Tasnim Ansari | M.S. Bioinformatics & Computational Biology, University of Maryland**
 
-New educational portfolio implementations of statistical inference and regression-tree concepts. The tree example is inspired by graduate machine learning training (BIOI603); original graded coursework was not available for verification. All datasets here are synthetic. No unpublished laboratory data are included.
+New educational portfolio implementations of statistical inference and regression-tree concepts. 
 
 ## Experiment 1: Confidence interval calibration
 
