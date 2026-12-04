@@ -52,3 +52,7 @@ The small skewed-sample condition undercovered the nominal 95% target in this si
 These are controlled synthetic demonstrations, not biological findings. A fixed seed makes execution reproducible, not definitive. With 200 replicates, Monte Carlo uncertainty can be substantial. Percentile-bootstrap intervals are not universally calibrated; the permutation test requires appropriate exchangeability. 
 
 [Academic portfolio](https://venusqueen.github.io/projects.html#academic-projects)
+
+## Recovered original coursework
+
+[Historical statistical learning and time-series results](docs/recovered_coursework.md) and [saved metrics](reports/historical_coursework_metrics.csv) document original executed coursework. The newly written [portable time-series adaptation](src/course_time_series.py) accepts the original monthly CSV. Install `requirements-time-series.txt` and run `python src/course_time_series.py SMU36935616562440001.csv`. The original input and a fresh execution remain outstanding. The historical results and new inference simulations are distinct.
