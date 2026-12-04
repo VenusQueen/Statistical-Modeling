@@ -16,7 +16,7 @@ def percentile(values,p):
 def bootstrap_mean_ci(x,rng,B=500):
     if len(x)<2 or B<2:
         raise ValueError("Need at least two observations and replicates")
-    means=[st.mean(rng.choices(x,k=len(x))) for _ in range(B)]
+    means=[math.fsum(rng.choices(x,k=len(x)))/len(x) for _ in range(B)]
     return percentile(means,.025),percentile(means,.975)
 
 def normal_mean_ci(x):
@@ -27,12 +27,12 @@ def normal_mean_ci(x):
 def permutation_test(a,b,rng,B=999):
     """Two-sided randomization test under exchangeability; plus-one correction."""
     if not a or not b or B<1: raise ValueError("Invalid sample or replicates")
-    observed=abs(st.mean(a)-st.mean(b))
+    observed=abs(math.fsum(a)/len(a)-math.fsum(b)/len(b))
     pooled=list(a)+list(b); n=len(a)
     exceed=0
     for _ in range(B):
         rng.shuffle(pooled)
-        exceed+=abs(st.mean(pooled[:n])-st.mean(pooled[n:]))>=observed-1e-12
+        exceed+=abs(math.fsum(pooled[:n])/n-math.fsum(pooled[n:])/len(b))>=observed-1e-12
     return (1+exceed)/(1+B)
 
 def run(out,reps=200,seed=42):
