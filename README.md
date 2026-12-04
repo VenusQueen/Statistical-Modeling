@@ -49,6 +49,6 @@ The small skewed-sample condition undercovered the nominal 95% target in this si
 
 ## Limitations
 
-These are controlled synthetic demonstrations, not biological findings. A fixed seed makes execution reproducible, not definitive. With 200 replicates, Monte Carlo uncertainty can be substantial. Percentile-bootstrap intervals are not universally calibrated; the permutation test requires appropriate exchangeability. No original coursework answers or instructor-provided materials are redistributed.
+These are controlled synthetic demonstrations, not biological findings. A fixed seed makes execution reproducible, not definitive. With 200 replicates, Monte Carlo uncertainty can be substantial. Percentile-bootstrap intervals are not universally calibrated; the permutation test requires appropriate exchangeability. 
 
 [Academic portfolio](https://venusqueen.github.io/projects.html#academic-projects)
