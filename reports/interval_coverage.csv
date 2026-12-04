@@ -1,0 +1,9 @@
+distribution,n,method,replicates,coverage,mc_se,mean_width
+normal,15,normal_approx,200,0.955,0.0146586152,0.9751897125
+normal,15,percentile_bootstrap,200,0.95,0.0154110350,0.9316911858
+normal,60,normal_approx,200,0.95,0.0154110350,0.5040491017
+normal,60,percentile_bootstrap,200,0.94,0.0167928556,0.4965395123
+exponential,15,normal_approx,200,0.89,0.0221246469,0.9401804238
+exponential,15,percentile_bootstrap,200,0.895,0.0216766003,0.8876591423
+exponential,60,normal_approx,200,0.955,0.0146586152,0.5045866747
+exponential,60,percentile_bootstrap,200,0.945,0.0161206389,0.4936162719
